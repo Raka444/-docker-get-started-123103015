@@ -1,6 +1,27 @@
 @import 'bootstrap/scss/bootstrap';
 
+html,
+body,
+#root {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  background: #dbeafe !important;
+}
+
+* {
+  background-color: transparent !important;
+}
+
 body {
-  background-color: #dbeafe;
-  font-family: "Lato";
+  background: #dbeafe !important;
+  font-family: "Lato", sans-serif;
+}
+
+.card,
+.shadow,
+.container,
+.container-fluid,
+main {
+  background: #dbeafe !important;
 }

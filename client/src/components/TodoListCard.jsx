@@ -41,11 +41,22 @@ export function TodoListCard() {
     if (items === null) return 'Loading...';
 
     return (
-        <>
+        <div
+            style={{
+                backgroundColor: '#dbeafe',
+                padding: '20px',
+                borderRadius: '12px',
+                minHeight: '300px',
+            }}
+        >
             <AddItemForm onNewItem={onNewItem} />
+
             {items.length === 0 && (
-                <p className="text-center">No items yet! Add one above!</p>
+                <p className="text-center">
+                    No items yet! Add one above!
+                </p>
             )}
+
             {items.map((item) => (
                 <ItemDisplay
                     key={item.id}
@@ -54,6 +65,6 @@ export function TodoListCard() {
                     onItemRemoval={onItemRemoval}
                 />
             ))}
-        </>
+        </div>
     );
 }
